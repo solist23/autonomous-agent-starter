@@ -30,7 +30,7 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/devforge-lab/autonomous-agent-starter
+git clone https://github.com/snowmanbs2005-bit/autonomous-agent-starter
 cd autonomous-agent-starter
 pip install -r requirements.txt
 python -m agent.cli
